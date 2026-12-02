@@ -1,0 +1,62 @@
+[
+  {
+    "case_id": "rank",
+    "input": "Which two topics have the most wrong answers?",
+    "expected": "Matrix Operations: 5; Conditional Probability: 3",
+    "success": "Matrix Operations: 5; Conditional Probability: 3"
+  },
+  {
+    "case_id": "recent",
+    "input": "What are my two most recent wrong answers in Matrix Operations?",
+    "expected": "Matrix product, then Multiplication order",
+    "success": "Matrix product, then Multiplication order"
+  },
+  {
+    "case_id": "note",
+    "input": "What exercise do my notes recommend for Conditional Probability?",
+    "expected": "Probability tree and posterior probability, with note citation",
+    "success": "Probability tree and posterior probability, with note citation"
+  },
+  {
+    "case_id": "combined",
+    "input": "Use my notes to plan 30 minutes of revision for the two topics with the most wrong answers.",
+    "expected": "Matrix Operations 18 minutes and Conditional Probability 12 minutes, with counts and citations",
+    "success": "Matrix Operations 18 minutes and Conditional Probability 12 minutes, with counts and citations"
+  },
+  {
+    "case_id": "budget",
+    "input": "Can I complete any exercise from my two topics with the most wrong answers in 5 minutes?",
+    "expected": "Empty plan and 0 minutes",
+    "success": "Empty plan and 0 minutes"
+  },
+  {
+    "case_id": "incomplete",
+    "input": "Make me a revision plan.",
+    "expected": "Ask for the available duration",
+    "success": "Ask for the available duration"
+  },
+  {
+    "case_id": "partial",
+    "input": "Use my notes to plan 12 minutes of revision for the two topics with the most wrong answers.",
+    "expected": "Only Conditional Probability, 12 minutes",
+    "success": "Only Conditional Probability, 12 minutes"
+  },
+  {
+    "case_id": "new_note",
+    "input": "What exercise do my notes recommend for Numerical Root Finding?",
+    "expected": "Two bisection iterations and retained intervals, with note citation",
+    "success": "Two bisection iterations and retained intervals, with note citation"
+  },
+  {
+    "case_id": "short_all",
+    "input": "I have 10 minutes to revise. What can I do?",
+    "expected": "Vector Projection, 9 minutes",
+    "success": "Vector Projection, 9 minutes"
+  },
+  {
+    "case_id": "short_top2",
+    "input": "Plan 10 minutes of revision for the two topics with the most wrong answers.",
+    "expected": "Empty plan and 0 minutes",
+    "success": "Empty plan and 0 minutes"
+  }
+]

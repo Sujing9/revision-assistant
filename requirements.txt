@@ -1,0 +1,2 @@
+# Python 3.10 or later. Part A uses only the standard library.
+# Part B dependencies are listed in minigpt/requirements.txt.

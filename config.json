@@ -1,0 +1,1 @@
+{"model":"deepseek-flash","thinking":{"type":"disabled"},"max_tokens":1024,"timeout":30,"retries":1,"max_calls":8,"concurrency":1}

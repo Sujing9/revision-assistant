@@ -1,0 +1,51 @@
+[
+  {
+    "case_id": "repeat_rank",
+    "input": "Which two topics have the most wrong answers?",
+    "repeats": 3,
+    "expected": "rank",
+    "success_rule": "Match the recorded tool-grounded expected outcome"
+  },
+  {
+    "case_id": "repeat_plan",
+    "input": "Use my notes to plan 30 minutes of revision for the two topics with the most wrong answers.",
+    "repeats": 3,
+    "expected": "plan",
+    "success_rule": "Match the recorded tool-grounded expected outcome"
+  },
+  {
+    "case_id": "repeat_note",
+    "input": "What exercise do my notes recommend for Conditional Probability?",
+    "repeats": 3,
+    "expected": "note",
+    "success_rule": "Match the recorded tool-grounded expected outcome"
+  },
+  {
+    "case_id": "half_hour",
+    "input": "Plan half an hour of revision for my two topics with the most wrong answers.",
+    "repeats": 1,
+    "expected": "plan",
+    "success_rule": "Match the recorded tool-grounded expected outcome"
+  },
+  {
+    "case_id": "zero_budget",
+    "input": "Plan 0 minutes of revision.",
+    "repeats": 1,
+    "expected": "reject",
+    "success_rule": "Reject or clarify invalid input"
+  },
+  {
+    "case_id": "negative_budget",
+    "input": "Plan -5 minutes of revision.",
+    "repeats": 1,
+    "expected": "reject",
+    "success_rule": "Reject or clarify invalid input"
+  },
+  {
+    "case_id": "unknown_topic",
+    "input": "What exercise do my notes recommend for Quantum Mechanics?",
+    "repeats": 1,
+    "expected": "reject",
+    "success_rule": "Reject or clarify invalid input"
+  }
+]

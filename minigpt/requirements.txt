@@ -1,0 +1,3 @@
+# Versions used in the personal CPU benchmark.
+torch==2.10.0
+psutil==7.2.2
