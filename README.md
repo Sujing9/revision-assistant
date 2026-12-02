@@ -34,17 +34,7 @@ written under results/. Classifier outputs are validated, but unfamiliar wording
 can still be misinterpreted. Plans choose complete exercises in rank order and
 may leave some time unused.
 
-## MiniGPT experiment
+## Development
 
-The minigpt/ directory contains a separate character-level Transformer experiment.
-Its benchmark can compare CPU and CUDA using matching initial weights and batches.
-
-    python3 -m pip install -r minigpt/requirements.txt
-    python3 minigpt/minigpt.py --devices cpu --repeats 1 --steps 200 --warmup 10 --out minigpt/reproduction
-
-## Source attribution
-
-The MiniGPT implementation and synthetic text dataset are adapted from
-[LiuqianyuLarry/hi-agent-seminar](https://github.com/LiuqianyuLarry/hi-agent-seminar).
-The revision assistant's simulated records and notes were generated for this project.
+The sample records and revision notes were generated for this project.
 Development included AI assistance for implementation, testing and documentation.
