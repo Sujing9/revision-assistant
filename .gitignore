@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/*
+!results/.gitkeep
+minigpt/reproduction/
+minigpt/course_run/
